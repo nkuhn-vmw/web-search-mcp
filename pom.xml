@@ -74,7 +74,7 @@
         <dependency>
             <groupId>io.pivotal.cfenv</groupId>
             <artifactId>java-cfenv-boot</artifactId>
-            <version>3.5.1</version>
+            <version>3.5.4</version>
         </dependency>
 
         <!-- HTTP Client for web search API calls -->
